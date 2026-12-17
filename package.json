@@ -1,6 +1,6 @@
 {
     "name": "@presource/test",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Storybook testing and verification utilities for the presource ecosystem",
     "type": "module",
     "main": "src/index.ts",
@@ -36,5 +36,9 @@
         "react-dom": "^18.2.0"
     },
     "author": "NQQT",
-    "license": "ISC"
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/presource/test.git"
+    }
 }
